@@ -9,7 +9,7 @@ redirect_from:
 
 I am a PhD student at MIT's Operations Research Center, where I feel fortunate to be advised by Professor [Chara Podimata](https://www.charapodimata.com/). Previously, I completed my diploma in Electrical Engineering and Computer Science at the National Technical University of Athens (NTUA), where I had the privilege of being mentored by Professor [Dimitris Fotakis](http://www.softlab.ntua.gr/~fotakis/).
 
-Research wise I am interested in the interplay between machine learning algorithms and humans. In particular, I am interested in exploring how algorithmic performance and fairness shift when data come from individuals actively adapting - strategically, socially, or cognitively - to the algorithm's outputs.
+My research explores the interplay between data and algorithms, with a focus on robustness and efficiency. I am particularly interested in understanding how we can make reliable decisions when data are scarce, noisy, or adversarially corrupted. My work takes two complementary directions. First, I design algorithms with provable guarantees under imperfect data. Second, I study how to curate data to improve algorithmic performance, from identifying informative subsets and filtering out corrupted observations to selecting training data for more precise statistical inference.
 
 <section class="interest-panel" id="research-interests">
   <h2>Research Interests</h2>
